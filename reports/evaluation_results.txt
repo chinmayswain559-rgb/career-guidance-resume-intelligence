@@ -1,0 +1,50 @@
+Rows: 240 | Train: 192 | Test: 48
+
+== Logistic Regression ==
+CV accuracy: 1.0
+Accuracy   : 1.0
+Precision  : 1.0
+Recall     : 1.0
+F1 score   : 1.0
+Confusion matrix:
+[[8 0 0 0 0 0]
+ [0 8 0 0 0 0]
+ [0 0 8 0 0 0]
+ [0 0 0 8 0 0]
+ [0 0 0 0 8 0]
+ [0 0 0 0 0 8]]
+
+== Decision Tree ==
+CV accuracy: 0.807
+Accuracy   : 0.833
+Precision  : 0.854
+Recall     : 0.833
+F1 score   : 0.834
+Confusion matrix:
+[[6 1 0 0 0 1]
+ [0 7 0 0 1 0]
+ [0 1 5 0 2 0]
+ [0 0 0 8 0 0]
+ [0 0 1 0 7 0]
+ [0 0 0 0 1 7]]
+
+== Random Forest ==
+CV accuracy: 1.0
+Accuracy   : 0.979
+Precision  : 0.981
+Recall     : 0.979
+F1 score   : 0.979
+Confusion matrix:
+[[7 1 0 0 0 0]
+ [0 8 0 0 0 0]
+ [0 0 8 0 0 0]
+ [0 0 0 8 0 0]
+ [0 0 0 0 8 0]
+ [0 0 0 0 0 8]]
+
+Best classifier: Logistic Regression (accuracy 1.0)
+Saved model: models/career_classifier.pkl
+
+== TF-IDF + Cosine Similarity recommender (60 resumes) ==
+Top-1 accuracy: 0.95
+Top-3 accuracy: 0.983

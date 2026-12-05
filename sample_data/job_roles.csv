@@ -1,0 +1,7 @@
+role,description,required_skills
+Machine Learning Engineer,builds trains and deploys machine learning and deep learning models using python data preprocessing and model evaluation,python;machine learning;deep learning;scikit-learn;tensorflow;pandas;numpy;statistics
+Web Developer,builds responsive websites and web applications frontend and backend with apis,html;css;javascript;react;node.js;git;rest api;sql
+Data Analyst,analyzes data with sql and excel builds reports dashboards and data visualization to support decisions,sql;excel;python;pandas;data visualization;statistics
+Software Engineer,designs develops tests and maintains software using data structures algorithms and object oriented programming,java;python;data structures;algorithms;oop;git;sql;problem solving
+DevOps Engineer,automates deployment and infrastructure with linux docker cloud and ci cd pipelines,linux;docker;aws;ci/cd;kubernetes;git;python
+Cybersecurity Analyst,protects systems and networks monitors threats and handles security incidents,cybersecurity;networking;linux;python;problem solving
